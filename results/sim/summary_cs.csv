@@ -1,0 +1,5 @@
+cs,consumer,rtt_mean_ms,rtt_median_ms,satisfaction_pct,tx_total,tx_per_satisfied,cs_hits,interests_at_producer
+on,D,100.09,92.25,100.0,1246,3.12,213,200
+on,E,35.4,33.75,100.0,1246,3.12,213,200
+off,D,101.14,96.0,100.0,2168,5.42,0,434
+off,E,165.68,156.12,100.0,2168,5.42,0,434

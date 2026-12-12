@@ -1,0 +1,4 @@
+consumer,hops,sent,satisfied,timeouts,satisfaction_pct,rtt_mean_ms,rtt_median_ms,rtt_p95_ms,rtt_min_ms,rtt_max_ms
+B,1,150,150,0,100.0,45.49,35.25,54.53,8.75,327.25
+D,2,150,150,0,100.0,100.84,93.88,128.41,48.25,365.75
+E,3,150,147,3,98.0,162.86,152.25,311.4,74.5,440.25

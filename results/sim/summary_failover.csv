@@ -1,0 +1,14 @@
+run,killed,fail_ms,recovery_ms,longest_gap_ms,timeouts_after_fail
+failover_flood_1,B,60000,155,638,7
+failover_flood_2,B,60000,150,597,8
+failover_flood_3,B,60000,205,481,6
+failover_learn_1,C,60000,551,642,2
+failover_learn_10,C,60000,436,501,0
+failover_learn_2,C,60000,443,533,1
+failover_learn_3,C,60000,410,471,0
+failover_learn_4,C,60000,304,563,0
+failover_learn_5,B,60000,373,498,0
+failover_learn_6,C,60000,369,486,0
+failover_learn_7,B,60000,387,593,0
+failover_learn_8,C,60000,351,459,0
+failover_learn_9,B,60000,430,604,0

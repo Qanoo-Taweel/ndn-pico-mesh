@@ -1,0 +1,24 @@
+name: build
+on: [push, pull_request]
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build simulator and tests
+        run: cmake -S . -B build && cmake --build build -j
+      - name: Unit tests
+        run: ./build/test_core
+      - name: Simulated measurements
+        run: ./tools/run_sim_experiments.sh
+  firmware:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Install Arduino-Pico core
+        run: |
+          arduino-cli core update-index --additional-urls https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+          arduino-cli core install rp2040:rp2040 --additional-urls https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+      - name: Compile for Pico 2 W
+        run: arduino-cli compile -b rp2040:rp2040:rpipico2w firmware/ndn_node

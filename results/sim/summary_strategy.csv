@@ -1,0 +1,3 @@
+strategy,satisfaction_pct,rtt_mean_ms,tx_interest,tx_data,tx_total,tx_per_satisfied,rx_total,duplicate_drops,unsolicited_drops
+flood,94.33,147.4,1186,873,2059,7.28,3213,1171,0
+learn,100.0,171.83,964,930,1894,6.31,1941,32,20
