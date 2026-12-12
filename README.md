@@ -20,7 +20,7 @@ the Pico firmware, a PC simulator, a PC node that uses real UDP multicast, and t
 | `tests/test_core.cpp` | Unit tests |
 | `tools/` | Experiment scripts, serial logger, log analysis and plots |
 | `results/sim/` | Raw simulator logs (`.csv.gz`) and summary tables (`summary_*.csv`) |
-| `docs/report.md` | Project report |
+| `docs/report.md`, `docs/rapor.md` | Project report (English, Turkish) |
 | `docs/figures/` | Figures used in the report |
 
 ## How it works
