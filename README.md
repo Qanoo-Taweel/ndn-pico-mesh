@@ -4,7 +4,7 @@ A small Named Data Networking (NDN) forwarder for the Raspberry Pi Pico 2 W and 
 mesh built from 4–5 boards. Data is requested by name (`/mesh/A/temp/42`), carried hop by hop
 through intermediate nodes, cached on the way, and the network keeps working when a node fails.
 
-**Group:** Qunoo A K Taweel (student no. `23291712`), Zeynep Arıcan (student no. `__________`)
+**Group:** Qunoo A K Taweel (student no. `23291712`), Zeynep Arıcan (student no. `24290319`)
 
 The forwarder core is plain, portable C++. The same source files are compiled into
 the Pico firmware, a PC simulator, a PC node that uses real UDP multicast, and the unit tests.
